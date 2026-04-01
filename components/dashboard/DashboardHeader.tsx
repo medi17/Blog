@@ -1,14 +1,20 @@
 'use client'
 
+import { logout } from '@/app/actions/auth'
+import { User } from '@/types'
 import { useState } from 'react'
 
-export default function DashboardHeader() {
+interface DashboardHeaderProps {
+  user: User | null; 
+}
+
+export default function DashboardHeader({user}:DashboardHeaderProps) {
   const [isOpen, setIsOpen] = useState(false)
 
   return (
     <header className="bg-gray-900 text-white shadow-sm">
       <div className="px-6 py-4 flex justify-between items-center">
-        <h1 className="text-2xl font-semibold">Welcome back!</h1>
+        <h1 className="text-2xl font-semibold">Welcome back! {user?.name}</h1>
         
         <div className="relative">
           <button
@@ -18,7 +24,7 @@ export default function DashboardHeader() {
             <div className="w-8 h-8 bg-colorOne rounded-full flex items-center justify-center text-white">
               U
             </div>
-            <span className="text-white">username</span>
+            <span className="text-white">{user?.name || 'username'}</span>
           </button>
 
           {isOpen && (
@@ -35,12 +41,12 @@ export default function DashboardHeader() {
               >
                 Settings
               </a>
-              <a
-                href="/"
-                className="block px-4 py-2 text-sm text-red-600 hover:bg-colorOne rounded-b-md"
+              <button
+                onClick={()=>logout()}
+                className="block w-full text-left px-4 py-2 text-sm text-red-600 hover:bg-colorOne rounded-b-md"
               >
                 Sign Out
-              </a>
+              </button>
             </div>
           )}
         </div>

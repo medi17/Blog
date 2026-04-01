@@ -3,6 +3,7 @@ export interface User {
   name: string
   email: string
   avatar?: string
+  role: 'user' | 'admin';
 }
 
 export interface Post {
@@ -24,4 +25,10 @@ export interface NavigationItem {
   href: string
   icon?: string
   children?: NavigationItem[]
+}
+
+export interface ApiResponse<T = any> {
+  success: boolean;
+  data?: T;
+  error?: string;
 }
