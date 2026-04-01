@@ -1,6 +1,6 @@
 'use client'
 
-import { BookHeart } from 'lucide-react'
+import { BookHeart, Menu } from 'lucide-react'
 import Link from 'next/link'
 import { useState } from 'react'
 import { Nunito } from 'next/font/google'
@@ -13,9 +13,9 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
-    <header className='px-5'>
+    <header>
       <nav className="container-custom">
-        <div className="flex justify-between items-center h-16">
+        <div className="flex justify-between items-center h-16 px-5 bg-gray-900">
           <Link href="/" className="text-xl font-bold text-colorOne flex justify-center items-center">
             <BookHeart size={16}/> <span className={logoFont.className}>Blogie</span>
           </Link>
@@ -51,32 +51,32 @@ export default function Header() {
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="md:hidden"
           >
-            Menu
+            <Menu/>
           </button>
         </div>
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="md:hidden py-4">
+          <div className="md:hidden py-4 px-5">
             <div className="flex flex-col space-y-3">
-              <Link href="/" className="text-gray-700 hover:text-colorOne">
+              <Link href="/" className="text-gray-400 hover:text-colorOne">
                 Home
               </Link>
-              <Link href="/about" className="text-gray-700 hover:text-colorOne">
+              <Link href="/about" className="text-gray-400 hover:text-colorOne">
                 About
               </Link>
-              <Link href="/blog" className="text-gray-700 hover:text-colorOne">
+              <Link href="/blog" className="text-gray-400 hover:text-colorOne">
                 Blog
               </Link>
-              <Link href="/pricing" className="text-gray-700 hover:text-colorOne">
+              <Link href="/pricing" className="text-gray-400 hover:text-colorOne">
                 Pricing
               </Link>
-              <Link href="/contact" className="text-gray-700 hover:text-colorOne">
+              <Link href="/contact" className="text-gray-400 hover:text-colorOne">
                 Contact
               </Link>
               <Link
                 href="/dashboard"
-                className="px-4 py-2 bg-colorOne text-white rounded-lg text-center hover:bg-blue-950"
+                className="px-4 py-2 bg-colorOne text-white rounded-lg text-center hover:bg-forHover"
               >
                 Dashboard
               </Link>

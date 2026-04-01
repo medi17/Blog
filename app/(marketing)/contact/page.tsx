@@ -27,7 +27,7 @@ export default function ContactPage() {
 
   return (
     <div className="container-custom py-12 ">
-      <div className="max-w-2xl mx-auto w-100">
+      <div className="md:max-w-2xl mx-auto w-70 md:w-100">
         <h1 className="text-4xl font-bold mb-6 text-center">Contact Us</h1>
         <p className="text-gray-600 text-center mb-8">
           Have questions? We'd love to hear from you.
@@ -81,7 +81,7 @@ export default function ContactPage() {
 
           <button
             type="submit"
-            className="w-full px-6 py-3 bg-colorOne text-white rounded-lg hover:bg-blue-700 transition"
+            className="w-full px-6 py-3 bg-colorOne text-white rounded-lg hover:bg-forHover"
           >
             Send Message
           </button>

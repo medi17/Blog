@@ -88,7 +88,7 @@ export default function PricingPage() {
                 className={`block text-center px-4 py-2 rounded-lg transition ${
                   plan.popular
                     ? 'bg-colorOne text-white hover:bg-forHover'
-                    : 'border-2 border-colorOne text-colorOne hover:bg-blue-50'
+                    : 'border-2 border-colorOne text-colorOne'
                 }`}
               >
                 {plan.cta}

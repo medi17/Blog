@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="container-custom py-12">
+    <div className="container-custom py-12 px-3">
       <div className="max-w-3xl mx-auto">
         <h1 className="text-4xl font-bold mb-6">About Us</h1>
         <div className="prose prose-lg">

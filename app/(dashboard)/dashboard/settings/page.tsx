@@ -30,7 +30,7 @@ export default function SettingsPage() {
               id="email"
               value={settings.email}
               onChange={(e) => setSettings({ ...settings, email: e.target.value })}
-              className="w-full px-4 py-2 border rounded-lg focus:ring-blue-500 focus:border-blue-500"
+              className="w-full px-4 py-2 border rounded-lg"
             />
           </div>
 
@@ -53,7 +53,7 @@ export default function SettingsPage() {
               id="darkMode"
               checked={settings.darkMode}
               onChange={(e) => setSettings({ ...settings, darkMode: e.target.checked })}
-              className="h-4 w-4 text-colorOne focus:ring-blue-500 border-gray-300 rounded"
+              className="h-4 w-4 text-colorOne rounded"
             />
             <label htmlFor="darkMode" className="ml-2 block text-sm text-gray-100">
               Enable dark mode
